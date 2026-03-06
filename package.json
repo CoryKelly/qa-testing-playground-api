@@ -1,0 +1,32 @@
+{
+  "name": "qa-practice-api",
+  "version": "1.0.0",
+  "description": "Local CRUD + Auth API for Cypress automation practice (with reset endpoint).",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "qa",
+    "automation",
+    "cypress",
+    "api",
+    "crud",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "lowdb": "^6.0.1",
+    "nanoid": "^5.0.7",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

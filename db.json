@@ -1,0 +1,52 @@
+{
+  "users": [
+    {
+      "id": "u_1",
+      "name": "Cory Kelly",
+      "email": "cory@test.com",
+      "role": "admin",
+      "passwordHash": "$2a$10$bq7StQJed55VkWOdN5YWnu/kdZP.TehAfCu2bmRgouG8FXDhj1QGG",
+      "createdAt": "2026-03-04T00:00:00.000Z"
+    },
+    {
+      "id": "u_2",
+      "name": "Jane Tester",
+      "email": "jane@test.com",
+      "role": "user",
+      "passwordHash": "$2a$10$pbKjCu7kzQxa7UPXlTZyJ.f1e7Y4aDbfqlJqyVzim8gPBKqdFslWK",
+      "createdAt": "2026-03-04T00:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p_1",
+      "name": "Laptop Stand",
+      "description": "Aluminum stand",
+      "price": 29.99,
+      "inStock": true,
+      "createdAt": "2026-03-04T00:00:00.000Z"
+    },
+    {
+      "id": "p_2",
+      "name": "USB-C Hub",
+      "description": "7-in-1 hub",
+      "price": 49,
+      "inStock": true,
+      "createdAt": "2026-03-04T00:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "o_1",
+      "userId": "u_2",
+      "items": [
+        {
+          "productId": "p_2",
+          "quantity": 1
+        }
+      ],
+      "status": "pending",
+      "createdAt": "2026-03-04T00:00:00.000Z"
+    }
+  ]
+}
